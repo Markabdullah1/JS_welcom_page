@@ -1,0 +1,7 @@
+.mark{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    transition: all 1s linear;
+}
